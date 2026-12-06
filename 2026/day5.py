@@ -10,7 +10,7 @@ with open('input5.txt') as f:
     poss = {0}
     fposs = {0}
     i = 0
-    while True:
+    while fposs:
         newfposs = set()
         for j in fposs:
             for k in n:
@@ -43,7 +43,6 @@ with open('input5.txt') as f:
                     if i < 3: count += x
                     count2 += x
         fposs = newfposs
-        if not fposs: break
         i += 1
 
 print(count)
