@@ -5,7 +5,7 @@ with open('input8.txt') as f:
     seed = n[0][1]
     ps = int(n[1][2])
     pl = int(n[2][2])
-    srcidx = lambda x: (f:=floor(.5+sqrt(2*x + .25 - 2*len(seed))))-1 + f-1-int(x - (.5*f*f - .5*f + len(seed)))
+    srcidx = lambda x: (w:=floor(.5+sqrt(2*x + .25 - 2*len(seed))))-1 + w-1-int(x - (.5*w*w - .5*w + len(seed)))
     def getat(x):
         while x >= len(seed): x = srcidx(x)
         return seed[x]
