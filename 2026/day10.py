@@ -54,6 +54,7 @@ with open('input10.txt') as f:
         closed = {}
         while opn:
             scr, rr, d = heapq.heappop(opn)
+            if rr in closed and closed[rr] < d: continue
             closed[rr] = d
             toadd = set()
             for dx, dy in ((1, 0), (0, 1), (-1, 0), (0, -1)):
